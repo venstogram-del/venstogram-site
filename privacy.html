@@ -15,11 +15,11 @@
       padding: 0 20px;
     }
     .privacy-card {
-      background: var(--card-bg);
+      background: #ffffff;
       border: 1px solid var(--border);
       border-radius: 20px;
       padding: 48px 40px;
-      box-shadow: 0 10px 40px rgba(0, 0, 0, 0.4);
+      box-shadow: 0 10px 35px rgba(15, 23, 42, 0.06);
     }
     .privacy-header {
       margin-bottom: 36px;
@@ -29,7 +29,7 @@
     .privacy-header h1 {
       font-size: clamp(1.8rem, 4vw, 2.4rem);
       margin-bottom: 12px;
-      background: linear-gradient(135deg, #fff 30%, var(--primary-light));
+      background: linear-gradient(135deg, #0f172a 30%, #6d28d9);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
@@ -43,38 +43,41 @@
     }
     .privacy-section h2 {
       font-size: 1.3rem;
-      color: #fff;
+      color: var(--text);
       margin-bottom: 12px;
       display: flex;
       align-items: center;
       gap: 10px;
     }
     .privacy-section p {
-      color: var(--text);
+      color: #334155;
       font-size: 0.98rem;
       line-height: 1.75;
       margin-bottom: 12px;
     }
     .privacy-section ul {
       margin: 12px 0 16px 24px;
-      color: var(--muted);
+      color: #334155;
     }
     .privacy-section li {
       margin-bottom: 8px;
       line-height: 1.6;
     }
+    .privacy-section li strong {
+      color: var(--text);
+    }
     .back-btn {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      color: var(--primary-light);
+      color: var(--primary);
       text-decoration: none;
       font-weight: 600;
       margin-bottom: 24px;
       transition: color 0.2s;
     }
     .back-btn:hover {
-      color: #fff;
+      color: var(--text);
     }
     @media (max-width: 640px) {
       .privacy-card {
