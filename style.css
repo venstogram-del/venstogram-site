@@ -267,7 +267,6 @@ section {
 }
 
 /* ===== FOUNDER CARD ===== */
-/* ===== FOUNDER CARD (LEAD & TEAM) ===== */
 .founder-card {
   display: grid;
   grid-template-columns: auto 1fr;
@@ -415,55 +414,6 @@ section {
 .founder-detail strong {
   color: #ffffff;
 }
-
-/* Карточка помощника команды */
-.founder-card--team {
-  background: rgba(22, 22, 42, 0.6);
-  border: 1px solid rgba(6, 182, 212, 0.25);
-  box-shadow: 0 8px 28px rgba(6, 182, 212, 0.08);
-  padding: 30px 36px;
-}
-
-.founder-card--team .founder-avatar {
-  width: 90px;
-  height: 90px;
-  box-shadow: 0 0 20px rgba(6, 182, 212, 0.25);
-  border: 2px solid rgba(6, 182, 212, 0.4);
-}
-
-.founder-card--team .founder-name {
-  font-size: 1.45rem;
-  color: #f1f5f9;
-}
-
-.founder-card--team .founder-role {
-  font-size: 0.92rem;
-  color: var(--accent);
-  margin-bottom: 14px;
-}
-
-/* Бейдж для разработчика команды */
-.founder-badge--dev {
-  background: linear-gradient(135deg, rgba(6, 182, 212, 0.2), rgba(14, 165, 233, 0.2));
-  border: 1px solid rgba(6, 182, 212, 0.45);
-  color: #e0f2fe;
-  box-shadow: 0 0 12px rgba(6, 182, 212, 0.2);
-}
-
-/* Теги для команды */
-.founder-tags--team {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-bottom: 18px;
-}
-
-.founder-tag--team {
-  background: rgba(6, 182, 212, 0.1);
-  border: 1px solid rgba(6, 182, 212, 0.25);
-  color: #cffafe;
-}
-
 
 /* ===== QUOTE ===== */
 .quote-block {
@@ -709,6 +659,110 @@ footer {
 .footer-dot {
   color: rgba(255, 255, 255, 0.2);
   font-size: 0.8rem;
+}
+
+/* ===== CONTACTS SECTION ===== */
+.contacts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 32px;
+}
+
+.contact-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px 22px;
+  text-decoration: none;
+  color: var(--text);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.contact-card::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--gradient);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  z-index: 0;
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary-light);
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.25);
+}
+
+.contact-card:hover::before {
+  opacity: 0.08;
+}
+
+.contact-icon {
+  font-size: 2rem;
+  width: 54px;
+  height: 54px;
+  background: rgba(124, 58, 237, 0.15);
+  border: 1px solid rgba(124, 58, 237, 0.3);
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  z-index: 1;
+}
+
+.contact-label {
+  font-size: 0.82rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+}
+
+.contact-val {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #fff;
+  transition: color 0.2s;
+}
+
+.contact-card:hover .contact-val {
+  color: var(--accent);
+}
+
+.footer-contacts {
+  margin-top: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.footer-contact-link {
+  color: var(--primary-light);
+  font-size: 0.9rem;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+
+.footer-contact-link:hover {
+  color: #fff;
+  text-decoration: underline;
 }
 
 /* ===== RESPONSIVE ===== */

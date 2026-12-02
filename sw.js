@@ -1,4 +1,4 @@
-const CACHE_NAME = 'venstogram-v11';
+const CACHE_NAME = 'venstogram-v12';
 const ASSETS = [
   '/',
   '/index.html',
